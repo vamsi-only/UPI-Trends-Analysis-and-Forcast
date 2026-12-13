@@ -70,4 +70,4 @@ upi-spending-trends/
 - Matplotlib
 - Seaborn
 - statsmodels
-- **Sources**: Daily UPI transaction volume and money transfer data was sourced from the [NPCI](https://www.npci.org.in/product/upi/product-statistics) website.
+**Sources**: Daily UPI transaction volume and money transfer data was sourced from the [NPCI](https://www.npci.org.in/product/upi/product-statistics) website.
