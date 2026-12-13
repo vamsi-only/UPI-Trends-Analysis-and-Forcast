@@ -58,16 +58,16 @@ upi-spending-trends/
 ├── notebooks/
 │   └── UPI_Economics_Project.ipynb
 └── README.md
+```
 
 ---
 
-## Tools Used
+## Tools Used and Data Sources
 
-Python
-Google Colab
-pandas
-Matplotlib
-Seaborn
-statsmodels
-
----
+-Python
+-Google Colab
+-pandas
+-Matplotlib
+-Seaborn
+-statsmodels
+-**Sources**/: Daily UPI transaction volume and money transfer data was sourced from the [NPCI](https://www.npci.org.in/product/upi/product-statistics) website.
