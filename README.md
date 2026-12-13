@@ -41,7 +41,7 @@ Between August 2024 and August 2026, daily UPI payments jumped from **482.7 mill
 ## 3. Forecast (July – August 2026)
 ![UPI Daily Payment Forecast](images/upi_forecast.png)
 
-To test how predictable UPI traffic is, a standard time-series model (SARIMAX) was trained on the first **22 months** of data using only two signals: the **7-day weekly rhythm** and a **payday flag** for the first 5 days of each month. Tested on the final **61 days (July–August 2026)**, it predicted daily UPI payments with an average error of **2.7%**/. That is, in the July–August 2026 test period, on a typical day with 776 million UPI payments, the model's prediction was off by only about 21 million payments.
+To test how predictable UPI traffic is, a standard time-series model (SARIMAX) was trained on the first **22 months** of data using only two signals: the **7-day weekly rhythm** and a **payday flag** for the first 5 days of each month. Tested on the final **61 days (July–August 2026)**, it predicted daily UPI payments with an average error of **2.7%**. That is, in the July–August 2026 test period, on a typical day with 776 million UPI payments, the model's prediction was off by only about 21 million payments.
 
 ---
 
@@ -64,10 +64,10 @@ upi-spending-trends/
 
 ## Tools Used and Data Sources
 
--Python
--Google Colab
--pandas
--Matplotlib
--Seaborn
--statsmodels
--**Sources**/: Daily UPI transaction volume and money transfer data was sourced from the [NPCI](https://www.npci.org.in/product/upi/product-statistics) website.
+- Python
+- Google Colab
+- pandas
+- Matplotlib
+- Seaborn
+- statsmodels
+- **Sources**: Daily UPI transaction volume and money transfer data was sourced from the [NPCI](https://www.npci.org.in/product/upi/product-statistics) website.
