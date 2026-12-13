@@ -34,14 +34,14 @@ Between August 2024 and August 2026, daily UPI payments jumped from **482.7 mill
 ![Payday Spending Pattern and Weekday vs Weekend Payment Size](images/upi_payday_and_weekend.png)
 
 * **Start of the month:** Daily spending spikes sharply between the 1st and 7th (averaging **₹95,420 Cr/day**) as salaries land and households pay rent, utilities, and EMIs, before tapering down to **₹79,472 Cr/day** during the final week (Days 23–31).
-* **Weekends:** People make just as many UPI payments on weekends (**642.7M/day**) as on weekdays (**641.2M/day**), but each payment is **₹188 smaller** on average as office/business transfers pause.
+* **Weekends:** People make just as many UPI payments on weekends (**642.7M/day**) as on weekdays (**641.2M/day**), but each payment is **₹188 smaller** on average as office/business transfers pause while low-value transactions increase.
 
 ---
 
 ## 3. Forecast (July – August 2026)
 ![UPI Daily Payment Forecast](images/upi_forecast.png)
 
-To test how predictable UPI traffic is, a standard time-series model (SARIMAX) was trained on the first **22 months** of data using only two signals: the **7-day weekly rhythm** and a **payday flag** for the first 5 days of each month. Tested on the final **61 days (July–August 2026)**, it predicted daily UPI payments with an average error of **2.7%**.
+To test how predictable UPI traffic is, a standard time-series model (SARIMAX) was trained on the first **22 months** of data using only two signals: the **7-day weekly rhythm** and a **payday flag** for the first 5 days of each month. Tested on the final **61 days (July–August 2026)**, it predicted daily UPI payments with an average error of **2.7%**/. That is, in the July–August 2026 test period, on a typical day with 776 million UPI payments, the model's prediction was off by only about 21 million payments.
 
 ---
 
@@ -58,3 +58,16 @@ upi-spending-trends/
 ├── notebooks/
 │   └── UPI_Economics_Project.ipynb
 └── README.md
+
+---
+
+## Tools Used
+
+Python
+Google Colab
+pandas
+Matplotlib
+Seaborn
+statsmodels
+
+---
